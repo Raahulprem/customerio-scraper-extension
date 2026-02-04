@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Customer.io Scraper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <h1>Customer.io Scraper</h1>
+    <div class="status">
+      <div>State: <span id="state">unknown</span></div>
+      <div>Items scraped: <span id="count">0</span></div>
+      <div id="progress" style="display: none;">
+        <div>Progress: <span id="progressText">0/0</span></div>
+        <div>Current: <span id="currentItem">-</span></div>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="start">Start (current tab)</button>
+      <button id="stop">Stop</button>
+    </div>
+    <hr />
+    <div class="actions">
+      <button id="exportJson">Export JSON</button>
+      <button id="exportCsv">Export CSV</button>
+      <button id="clear">Clear Data</button>
+    </div>
+    <p class="hint">
+      Open your <b>Newsletters</b> page in Customer.io first, then click <em>Start</em>. Keep this tab in focus during
+      the scrape.
+    </p>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+
+</html>
